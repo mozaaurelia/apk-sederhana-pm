@@ -1,0 +1,25 @@
+name: flutter_application_1
+description: A new Flutter project.
+
+# Versi environment Flutter
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Paket bawaan contoh project
+  cupertino_icons: ^1.0.6
+
+  # ✅ Tambahin provider di sini
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
